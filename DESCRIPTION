@@ -1,0 +1,26 @@
+Package: BreastCancerPredict
+Title: Breast Cancer Classification Using Machine Learning
+Version: 1.0.0
+Authors@R:
+    person("Zeyu", "Liu",
+           email = "zeyu1859@gmail.com",
+           role = c("aut", "cre"))
+Description: Provides a reproducible framework for breast cancer
+    classification using pretrained logistic regression and random
+    forest models. The package supports batch prediction from
+    30 numerical features, input validation, malignant-class
+    probability estimation, and classification of samples as
+    benign or malignant. Example data are provided to facilitate
+    reproducible analysis. Intended for research and educational
+    purposes, not clinical diagnosis.
+License: MIT + file LICENSE
+Encoding: UTF-8
+Roxygen: list(markdown = TRUE)
+Imports:
+    glmnet,
+    randomForest,
+    stats
+Config/roxygen2/version: 8.1.2
+Suggests: 
+    testthat (>= 3.0.0)
+Config/testthat/edition: 3
